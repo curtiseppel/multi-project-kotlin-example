@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patagonia Road Trip - Landmark Map</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏔️ Patagonia Road Trip Landmarks</h1>
+            <p>Your ultimate campervan adventure guide</p>
+        </header>
+
+        <div class="content">
+            <div class="sidebar">
+                <h2>Landmarks</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="national-park">National Parks</button>
+                    <button class="filter-btn" data-filter="glacier">Glaciers</button>
+                    <button class="filter-btn" data-filter="town">Towns</button>
+                    <button class="filter-btn" data-filter="viewpoint">Viewpoints</button>
+                </div>
+                <div id="landmark-list" class="landmark-list"></div>
+            </div>
+
+            <div class="map-container">
+                <div id="map"></div>
+                <div class="legend">
+                    <h3>Legend</h3>
+                    <div class="legend-item">
+                        <span class="legend-icon national-park">🏞️</span>
+                        <span>National Park</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon glacier">🧊</span>
+                        <span>Glacier</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon town">🏘️</span>
+                        <span>Town</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-icon viewpoint">⛰️</span>
+                        <span>Viewpoint</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
